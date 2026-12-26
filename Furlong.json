@@ -1,7 +1,7 @@
 {
   "SaveName": "Furlong: Down to the Wire",
-  "EpochTime": 1798286540,
-  "Date": "12/26/2026, 7:02:20 AM",
+  "EpochTime": 1798288091,
+  "Date": "12/26/2026, 7:28:11 AM",
   "VersionNumber": "",
   "GameMode": "Furlong",
   "GameType": "",
@@ -68,7 +68,7 @@
       "LuaScriptState": "",
       "XmlUI": "",
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/boards/oval-board.jpg",
+        "ImageURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/boards/oval-board.jpg",
         "ImageSecondaryURL": "",
         "ImageScalar": 1,
         "WidthScale": 0,
@@ -6204,7 +6204,7 @@
           "LuaScriptState": "",
           "XmlUI": "",
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/boards/three-sisters-board.jpg",
+            "ImageURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/boards/three-sisters-board.jpg",
             "ImageSecondaryURL": "",
             "ImageScalar": 1,
             "WidthScale": 0,
@@ -12342,7 +12342,7 @@
       "LuaScriptState": "",
       "XmlUI": "",
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/boards/chute.jpg",
+        "ImageURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/boards/chute.jpg",
         "ImageSecondaryURL": "",
         "ImageScalar": 1,
         "WidthScale": 0,
@@ -22100,7 +22100,7 @@
       ],
       "CustomDeck": {
         "13": {
-          "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+          "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
           "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
           "NumWidth": 5,
           "NumHeight": 3,
@@ -22150,7 +22150,7 @@
           "CardID": 1300,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -22201,7 +22201,7 @@
           "CardID": 1301,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -22252,7 +22252,7 @@
           "CardID": 1302,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -22303,7 +22303,7 @@
           "CardID": 1303,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -22354,7 +22354,7 @@
           "CardID": 1304,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -22405,7 +22405,7 @@
           "CardID": 1305,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -22456,7 +22456,7 @@
           "CardID": 1306,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -22507,7 +22507,7 @@
           "CardID": 1307,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -22558,7 +22558,7 @@
           "CardID": 1308,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -22609,7 +22609,7 @@
           "CardID": 1309,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -22660,7 +22660,7 @@
           "CardID": 1310,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -22711,7 +22711,7 @@
           "CardID": 1311,
           "CustomDeck": {
             "13": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/the-going.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/the-going.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/going.png",
               "NumWidth": 5,
               "NumHeight": 3,
@@ -28477,7 +28477,7 @@
       "CustomDeck": {
         "9": {
           "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-          "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+          "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
           "NumWidth": 5,
           "NumHeight": 3,
           "BackIsHidden": true,
@@ -28527,7 +28527,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -28578,7 +28578,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -28629,7 +28629,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -28680,7 +28680,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -28731,7 +28731,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -28782,7 +28782,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -28833,7 +28833,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -28884,7 +28884,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -28935,7 +28935,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -28986,7 +28986,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -29037,7 +29037,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -29088,7 +29088,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -29139,7 +29139,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -29190,7 +29190,7 @@
           "CustomDeck": {
             "9": {
               "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/bot-deck.png",
-              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/bot.png",
+              "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/backs/bot.png",
               "NumWidth": 5,
               "NumHeight": 3,
               "BackIsHidden": true,
@@ -29926,8 +29926,8 @@
       "LuaScriptState": "",
       "XmlUI": "",
       "CustomMesh": {
-        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/horse.obj",
-        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/texture-thunderbolt.png",
+        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/horse.obj",
+        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/texture-thunderbolt.png",
         "NormalURL": "",
         "ColliderURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/collider.obj",
         "Convex": true,
@@ -30761,8 +30761,8 @@
       "LuaScriptState": "",
       "XmlUI": "",
       "CustomMesh": {
-        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/horse.obj",
-        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/texture-dusty.png",
+        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/horse.obj",
+        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/texture-dusty.png",
         "NormalURL": "",
         "ColliderURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/collider.obj",
         "Convex": true,
@@ -31596,8 +31596,8 @@
       "LuaScriptState": "",
       "XmlUI": "",
       "CustomMesh": {
-        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/horse.obj",
-        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/texture-comet.png",
+        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/horse.obj",
+        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/texture-comet.png",
         "NormalURL": "",
         "ColliderURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/collider.obj",
         "Convex": true,
@@ -32431,8 +32431,8 @@
       "LuaScriptState": "",
       "XmlUI": "",
       "CustomMesh": {
-        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/horse.obj",
-        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/texture-marigold.png",
+        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/horse.obj",
+        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/texture-marigold.png",
         "NormalURL": "",
         "ColliderURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/collider.obj",
         "Convex": true,
@@ -33266,8 +33266,8 @@
       "LuaScriptState": "",
       "XmlUI": "",
       "CustomMesh": {
-        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/horse.obj",
-        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/texture-nightshade.png",
+        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/horse.obj",
+        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/texture-nightshade.png",
         "NormalURL": "",
         "ColliderURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/collider.obj",
         "Convex": true,
@@ -33541,7 +33541,7 @@
       ],
       "CustomDeck": {
         "7": {
-          "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/eclipse-deck.png",
+          "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/eclipse-deck.png",
           "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/movement.png",
           "NumWidth": 2,
           "NumHeight": 3,
@@ -33591,7 +33591,7 @@
           "CardID": 700,
           "CustomDeck": {
             "7": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/eclipse-deck.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/eclipse-deck.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/movement.png",
               "NumWidth": 2,
               "NumHeight": 3,
@@ -33642,7 +33642,7 @@
           "CardID": 700,
           "CustomDeck": {
             "7": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/eclipse-deck.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/eclipse-deck.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/movement.png",
               "NumWidth": 2,
               "NumHeight": 3,
@@ -33693,7 +33693,7 @@
           "CardID": 700,
           "CustomDeck": {
             "7": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/eclipse-deck.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/eclipse-deck.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/movement.png",
               "NumWidth": 2,
               "NumHeight": 3,
@@ -33744,7 +33744,7 @@
           "CardID": 701,
           "CustomDeck": {
             "7": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/eclipse-deck.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/eclipse-deck.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/movement.png",
               "NumWidth": 2,
               "NumHeight": 3,
@@ -33795,7 +33795,7 @@
           "CardID": 702,
           "CustomDeck": {
             "7": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/eclipse-deck.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/eclipse-deck.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/movement.png",
               "NumWidth": 2,
               "NumHeight": 3,
@@ -33846,7 +33846,7 @@
           "CardID": 703,
           "CustomDeck": {
             "7": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/eclipse-deck.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/eclipse-deck.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/movement.png",
               "NumWidth": 2,
               "NumHeight": 3,
@@ -33897,7 +33897,7 @@
           "CardID": 703,
           "CustomDeck": {
             "7": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/eclipse-deck.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/eclipse-deck.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/movement.png",
               "NumWidth": 2,
               "NumHeight": 3,
@@ -33948,7 +33948,7 @@
           "CardID": 703,
           "CustomDeck": {
             "7": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/eclipse-deck.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/eclipse-deck.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/movement.png",
               "NumWidth": 2,
               "NumHeight": 3,
@@ -33999,7 +33999,7 @@
           "CardID": 703,
           "CustomDeck": {
             "7": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/eclipse-deck.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/eclipse-deck.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/movement.png",
               "NumWidth": 2,
               "NumHeight": 3,
@@ -34050,7 +34050,7 @@
           "CardID": 703,
           "CustomDeck": {
             "7": {
-              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/sheets/eclipse-deck.png",
+              "FaceURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/sheets/eclipse-deck.png",
               "BackURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/backs/movement.png",
               "NumWidth": 2,
               "NumHeight": 3,
@@ -34101,8 +34101,8 @@
       "LuaScriptState": "",
       "XmlUI": "",
       "CustomMesh": {
-        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/horse.obj",
-        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/texture-eclipse.png",
+        "MeshURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/horse.obj",
+        "DiffuseURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/315a978f206e590abe67dafcde43ceccde7e8d85/figurines/texture-eclipse.png",
         "NormalURL": "",
         "ColliderURL": "https://raw.githubusercontent.com/pstilwell90/furlong-tts/a743de48f48c6b31e5cf0c9ce1c91aa674940ff0/figurines/collider.obj",
         "Convex": true,
